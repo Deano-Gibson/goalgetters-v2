@@ -1,0 +1,42 @@
+{
+  "name": "@goalgetters/mobile",
+  "version": "0.1.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "android": "expo run:android",
+    "build": "expo export",
+    "check": "pnpm typecheck",
+    "ios": "expo run:ios",
+    "lint": "eslint \"app/**/*.tsx\" \"src/**/*.ts\"",
+    "start": "expo start --dev-client",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@babel/runtime": "^7.29.2",
+    "@expo/metro-runtime": "~3.2.3",
+    "@goalgetters/config": "workspace:*",
+    "@goalgetters/shared": "workspace:*",
+    "@tanstack/react-query": "^5.53.1",
+    "expo": "^51.0.28",
+    "expo-constants": "~16.0.2",
+    "expo-linking": "~6.3.1",
+    "expo-modules-core": "~1.12.23",
+    "expo-sqlite": "^14.0.6",
+    "expo-status-bar": "~1.12.1",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-native": "0.74.5",
+    "react-native-web": "~0.19.10",
+    "styleq": "^0.2.1",
+    "zod": "^3.23.8",
+    "zustand": "^4.5.5"
+  },
+  "devDependencies": {
+    "@types/react": "~18.2.79",
+    "eslint": "^9.9.1",
+    "typescript": "^5.5.4",
+    "vitest": "^2.0.5"
+  }
+}

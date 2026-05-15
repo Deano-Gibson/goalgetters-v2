@@ -1,0 +1,20 @@
+{
+  "name": "goalgetters-v2",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@8.15.1",
+  "scripts": {
+    "build": "pnpm -r build",
+    "check": "pnpm -r check",
+    "dev:api": "pnpm --filter @goalgetters/api start:dev",
+    "dev:mobile": "pnpm --filter @goalgetters/mobile start",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "@goalgetters/config": "workspace:*",
+    "prettier": "^3.3.3",
+    "typescript": "^5.5.4"
+  }
+}

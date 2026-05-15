@@ -1,0 +1,13 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "baseUrl": ".",
+    "paths": {
+      "@goalgetters/shared": ["../../packages/shared/src/index.ts"],
+      "@goalgetters/config": ["../../packages/config/src/index.ts"],
+      "@/*": ["src/*"]
+    }
+  },
+  "include": ["app/**/*.tsx", "src/**/*.ts", "src/**/*.tsx"]
+}

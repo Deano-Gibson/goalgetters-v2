@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "GoalGetters",
+    "slug": "goalgetters-v2",
+    "scheme": "goalgetters",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.goalgetters.v2"
+    },
+    "android": {
+      "package": "com.goalgetters.v2"
+    },
+    "plugins": []
+  }
+}
